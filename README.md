@@ -1,4 +1,4 @@
-# Spearmint 🌿 — AI Product Recommender
+ AI Product Recommender
 
 A beautiful, AI-powered product recommendation web app built with **React + Vite + Tailwind CSS**, backed by **Groq's Llama 3.3 70B** model for natural language product search.
 
